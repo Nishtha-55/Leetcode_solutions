@@ -488,6 +488,7 @@
 | [0868-binary-gap](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/0868-binary-gap) |
 | [1009-complement-of-base-10-integer](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1009-complement-of-base-10-integer) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1238-circular-permutation-in-binary-representation](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1238-circular-permutation-in-binary-representation) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1310-xor-queries-of-a-subarray) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -520,6 +521,7 @@
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0991-broken-calculator](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1201-ugly-number-iii) |
+| [1238-circular-permutation-in-binary-representation](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1238-circular-permutation-in-binary-representation) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -574,6 +576,7 @@
 | [0093-restore-ip-addresses](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/0093-restore-ip-addresses) |
 | [0401-binary-watch](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/0401-binary-watch) |
 | [0526-beautiful-arrangement](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/0526-beautiful-arrangement) |
+| [1238-circular-permutation-in-binary-representation](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/1238-circular-permutation-in-binary-representation) |
 ## Enumeration
 |  |
 | ------- |
