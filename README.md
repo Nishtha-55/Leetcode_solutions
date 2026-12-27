@@ -384,6 +384,7 @@
 | [3614-process-string-with-special-operations-ii](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -581,6 +582,7 @@
 | [3783-mirror-distance-of-an-integer](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3895-count-digit-appearances) |
 ## Backtracking
 |  |
@@ -664,6 +666,7 @@
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3838-weighted-word-mapping](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Nishtha-55/Leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Doubly-Linked List
 |  |
 | ------- |
